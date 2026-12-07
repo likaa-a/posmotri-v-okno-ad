@@ -285,6 +285,7 @@ ol {
 
 .content__video-card-thumbnail {
   inline-size: 194px;
+  min-inline-size: 194px;
   block-size: 103px;
   object-fit: cover;
   object-position: center;
